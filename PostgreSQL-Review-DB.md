@@ -9,3 +9,8 @@ Import from Backup to local machine
 ```
 pg_restore --dbname=review 2017-12-11-review.db --user review --password -h 127.0.0.1 --clean
 ``` 
+
+To update the calculations on the database run
+```
+python3 -c 'from runpolling import calculate_comparison; calculate_comparison()'
+```
