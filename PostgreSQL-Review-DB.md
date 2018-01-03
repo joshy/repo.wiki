@@ -14,3 +14,9 @@ To update the calculations on the database run
 ```
 python3 -c 'from runpolling import calculate_comparison; calculate_comparison()'
 ```
+
+
+To connect via psql
+```
+psql -h localhost -p 5432 -U review
+```
