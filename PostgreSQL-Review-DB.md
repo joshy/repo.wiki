@@ -1,7 +1,7 @@
 ### Backup from Snowfox
 Backup location on  Snowfox `/mnt/4t/review_backup/`
 ```
-pg_dump --no-owner -d review -F c  -t reports > 2017-12-11-review.db
+pg_dump --user review --host localhost --no-owner -d review -F c  -t reports > 2017-12-11-review.db
 ```
 
 ### Import from Backup to local machine
