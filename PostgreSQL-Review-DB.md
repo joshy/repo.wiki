@@ -18,3 +18,6 @@ python3 -c 'from runpolling import calculate_comparison; calculate_comparison()'
 ```
 psql -h localhost -p 5432 -U review
 ```
+
+### To run a sql script 
+psql -U review -h localhost -d review -a -f <script-name>.sql
