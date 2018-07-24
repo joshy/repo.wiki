@@ -1,3 +1,6 @@
+## DB Password
+DB password can be found on the server in the `instance/config.cfg` file.
+
 ### Backup from Snowfox
 Backup location on  Snowfox `/mnt/4t/review_backup/`
 ```
